@@ -39,5 +39,22 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       //填充数组
       xx[index] = element;
    ```
+   * 字符串、数值、布尔值可以混写<br/>
+   ```javascript
+      var xx = Array("A",666，false);
+   ```
+5. 对象
+   * 声明对象<br/>
+   ```javascript
+      var yy = Object();
+      yy.name = "John";
+      yy.year = 14;
+      yy.att = false;
+      //声明方法1
+      var yy = {name:"John",year:14,att: false};
+      //声明方法2
+   ```
+6. 比较操作符
+    
    
    
